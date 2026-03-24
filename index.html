@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Convertor</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #91ED95;
+        }
+
+        .container{
+            height: 400px;
+            width: 600px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px #5f61608a;
+            background-color: #BDEAD6;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .container h1{
+            margin: auto;
+            color: #008B9D;
+            font-size: 40px;
+        }
+
+        .container > div{
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+        }
+
+        .container > div label{
+            font-size: 24px;
+            color: #008B9D;
+        }
+
+        .container > div input{
+            border: 2px solid #797a79be;
+            width: 65%;
+            padding: 6px;
+            font-size: 20px;
+            color: green;
+            background-color: #D0F2DD;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Temperature Convertor</h1>
+        <div>
+            <label for="Celsius">Celsius:</label>
+            <input id="Celsius" type="number" placeholder="Enter Temperature">
+        </div>
+        <div>
+            <label for="Fahrenheit">Fahrenheit:</label>
+            <input id="Fahrenheit" type="number" placeholder="Enter Temperature">
+        </div>
+        <div>
+            <label for="Kelvin">Kelvin:</label>
+            <input id="Kelvin" type="number" placeholder="Enter Temperature">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
